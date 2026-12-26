@@ -68,9 +68,9 @@ My current focus:
 ## Selected work
 
 <p align="center">
-<a href="https://mehediswpu.vercel.app/projects/multi-agent-orchestrator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-orchestrator-dark.svg"><img src="./assets/project-orchestrator-light.svg" width="276" alt="Enterprise Multi-Agent Orchestrator: research, SQL and code-execution agents working as one system. Read the case study."></picture></a>
-<a href="https://mehediswpu.vercel.app/projects/hybrid-rag-knowledge-mesh"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-rag-dark.svg"><img src="./assets/project-rag-light.svg" width="276" alt="Distributed Hybrid RAG: Qdrant dense search and BM25, merged with Reciprocal Rank Fusion. Read the case study."></picture></a>
-<a href="https://mehediswpu.vercel.app/projects/resilient-llm-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-gateway-dark.svg"><img src="./assets/project-gateway-light.svg" width="276" alt="Distributed LLM Gateway: rate limiting, semantic caching and circuit breakers. Read the case study."></picture></a>
+<a href="https://mehediswpu.vercel.app/projects/multi-agent-orchestrator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-orchestrator-dark.svg"><img src="./assets/project-orchestrator-light.svg" width="270" alt="Enterprise Multi-Agent Orchestrator: research, SQL and code-execution agents working as one system. Read the case study."></picture></a>
+<a href="https://mehediswpu.vercel.app/projects/hybrid-rag-knowledge-mesh"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-rag-dark.svg"><img src="./assets/project-rag-light.svg" width="270" alt="Distributed Hybrid RAG: Qdrant dense search and BM25, merged with Reciprocal Rank Fusion. Read the case study."></picture></a>
+<a href="https://mehediswpu.vercel.app/projects/resilient-llm-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-gateway-dark.svg"><img src="./assets/project-gateway-light.svg" width="270" alt="Distributed LLM Gateway: rate limiting, semantic caching and circuit breakers. Read the case study."></picture></a>
 </p>
 
 More on [my portfolio](https://mehediswpu.vercel.app/).
