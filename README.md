@@ -1,150 +1,102 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/hero-phone-light.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Mehedi Hasan, Senior AI / LLM Engineer, currently at XYNEXI. Dhaka, Bangladesh, open to remote. Diagram: a request goes to a planner, then to retrieval, tools and voice agents, then to evals, which either send it back to the planner or release the reply.">
+</picture>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:203a43,100:2c5364&text=Mehedi%20Hasan&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Senior%20AI%20%2F%20LLM%20Engineer&descSize=22&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+I build production AI systems: multi-agent platforms, RAG pipelines, and the Python backends that keep them running under real traffic. I've spent **5+ years** taking AI from prototype to production, and I'm currently at **[XYNEXI](https://xynexi.com/)**.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=LLM-Powered+Multi-Agent+Systems;RAG+Pipelines+%26+Agent+Orchestration;AI+Evaluation+Frameworks;Production-Grade+Python+Backends" alt="Typing SVG" />
+<a href="mailto:mehediswpu@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img src="./assets/link-email-light.svg" height="42" alt="Email"></picture></a>
+<a href="https://www.linkedin.com/in/mehedihasan555552/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img src="./assets/link-linkedin-light.svg" height="42" alt="LinkedIn"></picture></a>
+<a href="https://mehediswpu.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><img src="./assets/link-portfolio-light.svg" height="42" alt="Portfolio"></picture></a>
+<a href="https://x.com/ridoy123439"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-x-dark.svg"><img src="./assets/link-x-light.svg" height="42" alt="X"></picture></a>
+<a href="https://www.facebook.com/mehedihasan555552/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-facebook-dark.svg"><img src="./assets/link-facebook-light.svg" height="42" alt="Facebook"></picture></a>
+<a href="https://www.instagram.com/mehedihasan555552/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-instagram-dark.svg"><img src="./assets/link-instagram-light.svg" height="42" alt="Instagram"></picture></a>
+
+## Now
+
+<p>
+<a href="https://xynexi.com/">
+  <picture>
+    <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/xynexi-dark.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/xynexi-phone-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/xynexi-phone-light.svg">
+    <img src="./assets/xynexi-light.svg" width="100%" alt="Currently at XYNEXI, an AI go-to-market platform. Its reasoning agents identify, engage and qualify buyers, then deliver ready-to-buy customers to sales teams.">
+  </picture>
 </a>
+</p>
 
-<br/>
+My current focus:
 
-![Location](https://img.shields.io/badge/📍_Dhaka,_Bangladesh-0f2027?style=for-the-badge)
-![Experience](https://img.shields.io/badge/⏳_5+_Years_Experience-203a43?style=for-the-badge)
-![Remote](https://img.shields.io/badge/🌍_Open_to_Remote-2c5364?style=for-the-badge)
+- **Multi-agent platforms** orchestrated with LangGraph
+- **Better RAG** through stronger retrieval and evaluation
+- **Real-time voice agents** and AI-driven automation
+- **Evaluation frameworks** that catch regressions early
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-**Senior AI/LLM Engineer with 5+ years building production AI systems and scalable Python backends.**
-Specialised in **LLM-powered multi-agent systems, RAG pipelines, agent orchestration, and AI evaluation frameworks.**
-
-I take AI from prototype to production: reliable agents, observable pipelines, and backends that hold up under real traffic.
+## What I do
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 What I Build
-- Multi-agent systems with **LangGraph**
-- Production **RAG** pipelines
-- Agent orchestration & tool-use workflows
-- **LLM evaluation** & quality frameworks
-- Real-time voice & chat AI agents
+**What I build**
+
+- Multi-agent systems with LangGraph
+- Production RAG pipelines
+- Agent orchestration and tool-use workflows
+- LLM evaluation and quality frameworks
+- Real-time voice and chat agents
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ How I Build
-- Scalable **Python** backends (Django, FastAPI)
+**How I build it**
+
+- Scalable Python backends in Django and FastAPI
 - Clean, spec-driven architecture
-- **React** frontends for AI products
+- React frontends for AI products
 - Dockerised, CI/CD-ready deployments
-- Observability, testing, and evals first
+- Observability, testing and evals first
 
 </td>
 </tr>
 </table>
 
----
+## Selected work
 
-## 🛠️ Tech Stack
+<p align="center">
+<a href="https://mehediswpu.vercel.app/projects/multi-agent-orchestrator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-orchestrator-dark.svg"><img src="./assets/project-orchestrator-light.svg" width="276" alt="Enterprise Multi-Agent Orchestrator: research, SQL and code-execution agents working as one system. Read the case study."></picture></a>
+<a href="https://mehediswpu.vercel.app/projects/hybrid-rag-knowledge-mesh"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-rag-dark.svg"><img src="./assets/project-rag-light.svg" width="276" alt="Distributed Hybrid RAG: Qdrant dense search and BM25, merged with Reciprocal Rank Fusion. Read the case study."></picture></a>
+<a href="https://mehediswpu.vercel.app/projects/resilient-llm-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-gateway-dark.svg"><img src="./assets/project-gateway-light.svg" width="276" alt="Distributed LLM Gateway: rate limiting, semantic caching and circuit breakers. Read the case study."></picture></a>
+</p>
 
-**AI / LLM**
+More on [my portfolio](https://mehediswpu.vercel.app/).
 
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![LiveKit](https://img.shields.io/badge/LiveKit-000000?style=flat-square&logo=livekit&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+## Stack
 
-**Backend & Data**
+<p>
+<picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/stack-phone-light.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="AI and LLM: LangGraph, LangChain, OpenAI, Anthropic, LiveKit, TensorFlow, scikit-learn. Backend and data: Python, Django, FastAPI, PostgreSQL, Redis. Frontend and DevOps: React, JavaScript, Docker, Git.">
+</picture>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+## On GitHub
 
-**Frontend & DevOps**
+<p>
+<picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stats-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/stats-phone-light.svg">
+  <img src="./assets/stats-light.svg" width="100%" alt="GitHub contributions over the last 12 months, repositories, stars, followers and top languages">
+</picture>
+</p>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Work with me
 
----
-
-## 🧠 Profile in Code
-
-```python
-class MehediHasan:
-    role = "Senior AI/LLM Engineer"
-    experience_years = 5
-    location = "Dhaka, Bangladesh 🇧🇩"
-
-    specialisations = [
-        "LLM-powered multi-agent systems",
-        "RAG pipelines",
-        "Agent orchestration (LangGraph)",
-        "AI evaluation frameworks",
-        "Scalable Python backends",
-    ]
-
-    def philosophy(self):
-        return "Ship AI that is reliable, measurable, and production-ready."
-```
-
----
-
-## 🔭 Current Focus
-
-- 🌟 Building multi-agent platforms with **LangGraph** orchestration
-- 📚 Improving RAG quality through better retrieval and evaluation
-- 🎙️ Real-time voice agents and AI-driven automation
-- 🧪 Designing evaluation frameworks that catch regressions early
-- 🤝 Freelance & remote collaborations via **Fiverr** and **Freelancer**
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mehedihasan555552&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedihasan555552&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mehedihasan555552&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mehedihasan555552)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehedi-hasan-b402b4116/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](http://mehedi555552.pythonanywhere.com/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/ridoy123439)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/mehedihasan555552/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mehedihasan555552/)
-
-📧 **Email:** [Your Email Here] &nbsp;•&nbsp; 💼 **Fiverr:** [Your Fiverr Profile] &nbsp;•&nbsp; 🌐 **Freelancer:** [Your Freelancer Profile]
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=mehedihasan555552&color=38bdf8&style=for-the-badge" alt="Profile Views" />
-
-<br/><br/>
-
-*"Make it work, make it right, make it fast."* — Kent Beck
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2c5364,50:203a43,100:0f2027&section=footer" width="100%" alt="footer" />
-
-</div>
+I take on freelance and remote projects, including through Fiverr and Freelancer. If you need an agent, a RAG pipeline or an AI backend that holds up in production, [send me an email](mailto:mehediswpu@gmail.com).
