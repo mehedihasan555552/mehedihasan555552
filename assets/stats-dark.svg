@@ -377,6 +377,7 @@
 <rect x="792.1" y="133.1" width="11.8" height="11.8" rx="3" fill="#17303a"/>
 <rect x="792.1" y="147.6" width="11.8" height="11.8" rx="3" fill="#17303a"/>
 <rect x="792.1" y="162.2" width="11.8" height="11.8" rx="3" fill="#17303a"/>
+<rect x="792.1" y="176.7" width="11.8" height="11.8" rx="3" fill="#17303a"/>
 <clipPath id="b"><rect x="36" y="230" width="768" height="10" rx="5"/></clipPath><g clip-path="url(#b)">
 <rect x="36.0" y="230" width="401.3" height="10" fill="#62cbef"/>
 <rect x="436.8" y="230" width="146.1" height="10" fill="#ffb454"/>
